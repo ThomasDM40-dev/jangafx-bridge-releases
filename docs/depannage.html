@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dépannage — JangaFX Bridge</title>
 <link rel="icon" href="logos/embergen.png">
-<link rel="stylesheet" href="style.css?v=0.29.0">
+<link rel="stylesheet" href="style.css?v=0.30.0">
 </head>
 <body class="eg">
 <a class="skip" href="#content">Aller au contenu</a>
@@ -19,8 +19,8 @@
 </header>
 <div class="layout">
   <nav class="side">
-    <a class="drop" href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Fjangafx-bridge-releases%2Fmain%2Findex.json&amp;blender_version_min=4.5.0" title="Glissez ce bouton dans une fenêtre de Blender 4.5+" draggable="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>Glisser-déposer dans Blender</a>
-    <p class="drop-hint">…ou <a href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip">télécharger</a> et <a href="installation.html#installer-depuis-un-fichier-zip">Install from Disk</a></p>
+    <a class="drop" href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.30.0/jangafx_bridge-0.30.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Fjangafx-bridge-releases%2Fmain%2Findex.json&amp;blender_version_min=4.5.0" title="Glissez ce bouton dans une fenêtre de Blender 4.5+" draggable="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>Glisser-déposer dans Blender</a>
+    <p class="drop-hint">…ou <a href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.30.0/jangafx_bridge-0.30.0.zip">télécharger</a> et <a href="installation.html#installer-depuis-un-fichier-zip">Install from Disk</a></p>
     <details open><summary>Sommaire</summary><ul>
 <li><a href="index.html">JangaFX Bridge pour EmberGen</a></li>
 <li><a href="installation.html">Installation</a></li>
@@ -36,25 +36,22 @@
   <main id="content">
 <article>
 <h1 id="dépannage">Dépannage</h1>
-<p>Les problèmes les plus courants et ce qu'il faut faire. Pensez aussi à lire le
-<a href="premiers-pas.html#le-rapport-du-projet">rapport du projet</a> : il signale beaucoup de ces cas et propose souvent le
-bon bouton.</p>
-<h2 id="les-vdb-sont-lents-à-lire">Les VDB sont lents à lire</h2>
-<p><strong>Ce que vous voyez</strong> : Blender met longtemps à changer d'image ; la section <strong>Export</strong> affiche « Slow to read: no
-grid index » et le rapport dit « Les VDB n'ont pas de table des grilles : lecture lente ».</p>
-<p><strong>Pourquoi</strong> : les VDB écrits par EmberGen n'ont pas de table des grilles. Blender relit tout le fichier pour
-chaque grille, à chaque image.</p>
-<p><strong>Que faire</strong> : cliquez sur <strong>Optimize VDB Files</strong> (section <strong>Export</strong>, ou directement dans le rapport). L'add-on
-écrit une copie indexée, sans perte (mêmes grilles, mêmes valeurs), dans un sous-dossier <code>JangaFX Optimized</code> à
-côté de l'export, puis l'utilise : la ligne devient « Optimized VDB copy in use ». Prévoyez la place sur le disque
-(la taille est indiquée sous le bouton). Échap pendant la conversion l'annule (les fichiers déjà convertis sont
-gardés).</p>
-<figure><a href="images/pan-02-export.png"><img alt="Optimize VDB Files dans la section Export" src="images/pan-02-export.png" loading="lazy"></a><figcaption>Optimize VDB Files dans la section Export</figcaption></figure>
+<p>Les problèmes les plus courants et ce qu'il faut faire.</p>
+<h2 id="blender-rame-avec-un-gros-vdb">Blender rame avec un gros VDB</h2>
+<p><strong>Dans la vue 3D</strong> : vérifiez que <strong>Viewport Display</strong> (section <strong>Export</strong>) est sur <strong>Fast</strong>. Juste après l'import,
+attendez la fin de la barre <strong>Fast viewport</strong> : les copies légères se préparent en arrière-plan. Si l'export est dans
+un dossier protégé ou sur un disque plein, elles ne peuvent pas être écrites et la vue 3D garde les fichiers
+d'origine.</p>
+<p><strong>Au rendu</strong> : les VDB écrits par EmberGen n'ont pas de table des grilles, Blender relit donc tout le fichier pour
+chaque grille, à chaque image. Cliquez sur <strong>Optimize VDB Files</strong> (section <strong>Export</strong>, sous <strong>File Details</strong>) :
+l'add-on écrit une copie indexée, sans perte, dans un sous-dossier <code>JangaFX Optimized</code> à côté de l'export, puis
+l'utilise. Prévoyez la place sur le disque (la taille est indiquée sous le bouton). Échap pendant la conversion
+l'annule (les fichiers déjà convertis sont gardés).</p>
+<figure><a href="images/pan-02-export.png"><img alt="La section Export" src="images/pan-02-export.png" loading="lazy"></a><figcaption>La section Export</figcaption></figure>
 <h2 id="le-matériau-vient-dune-ancienne-version">Le matériau vient d'une ancienne version</h2>
-<p><strong>Ce que vous voyez</strong> : le rapport dit « Le matériau a été construit par une autre version du look EmberGen ».</p>
+<p><strong>Ce que vous voyez</strong> : après une mise à jour de l'add-on, un effet importé avant n'a pas le nouveau look.</p>
 <p><strong>Pourquoi</strong> : l'add-on a été mis à jour depuis l'import ; le matériau de votre fichier date de l'ancienne version.</p>
-<p><strong>Que faire</strong> : cliquez sur le bouton proposé dans le rapport, <strong>Rebuild Material (Reload)</strong>, ou sur <strong>Reload</strong>
-dans la section <strong>Export</strong>. Le matériau est reconstruit depuis le projet.</p>
+<p><strong>Que faire</strong> : cliquez sur <strong>Reload</strong> dans la section <strong>Export</strong>. Le matériau est reconstruit depuis le projet.</p>
 <h2 id="les-couleurs-changent-après-lajout">Les couleurs changent après l'ajout</h2>
 <p><strong>Ce que vous voyez</strong> : après avoir ajouté un effet exporté en <code>.blend</code> dans une autre scène, il n'a pas les
 mêmes couleurs ; la section <strong>Export to .blend</strong> affiche « colour settings differ from the source file, the effect
@@ -106,8 +103,8 @@ Blender. Si aucune n'est choisie, il rend avec le processeur.</p>
 programmes gourmands pendant une vérification.</p>
 <h2 id="une-vérification-refuse-de-démarrer">Une vérification refuse de démarrer</h2>
 <ul>
-<li>« Fix the scene first (… problem(s) in the project report) » : corrigez d'abord ce que dit le rapport (par
-  exemple une lumière du projet manquante : <strong>Apply Project Scene</strong>).</li>
+<li>« Fix the scene first: … problem(s), listed under the button » : corrigez d'abord ce qui est écrit sous le bouton
+  (par exemple une lumière du projet manquante : <strong>Apply Project Scene</strong>).</li>
 <li>« A background check or Auto Match is already running » : attendez la fin du travail en cours, ou arrêtez-le
   avec la croix.</li>
 <li>« Needs the EmberGen project (.ember) of this export » : l'export n'a pas de projet <code>.ember</code> à côté ; ouvrez-le
@@ -132,7 +129,7 @@ GitHub.</p>
 <a class="prev" href="assistant-ia.html"><span>Précédent</span>L&#x27;assistant IA</a>
 </nav>
   </main>
-  <aside class="toc"><p>Sur cette page</p><ul><li><a href="#les-vdb-sont-lents-à-lire">Les VDB sont lents à lire</a></li>
+  <aside class="toc"><p>Sur cette page</p><ul><li><a href="#blender-rame-avec-un-gros-vdb">Blender rame avec un gros VDB</a></li>
 <li><a href="#le-matériau-vient-dune-ancienne-version">Le matériau vient d'une ancienne version</a></li>
 <li><a href="#les-couleurs-changent-après-lajout">Les couleurs changent après l'ajout</a></li>
 <li><a href="#la-vitesse-nest-pas-la-bonne">La vitesse n'est pas la bonne</a></li>
@@ -155,7 +152,7 @@ document.querySelectorAll(".drop").forEach(function (a) {
   <a href="index.html"><img src="logos/embergen.png" alt="" width="20" height="20">EmberGen</a>
   <a href="liquigen/index.html"><img src="logos/liquigen.png" alt="" width="20" height="20">LiquiGen</a>
   <span><img src="logos/logo-bridge.png" alt="" width="20" height="20"> JangaFX Bridge</span>
-  <span>v0.29.0</span>
+  <span>v0.30.0</span>
   <small>EmberGen et LiquiGen sont des marques de JangaFX ; leurs logos désignent ici les logiciels.</small>
 </footer>
 </body>

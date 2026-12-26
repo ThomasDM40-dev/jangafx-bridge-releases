@@ -62,17 +62,6 @@ rechargé (si **Auto Reload** est coché).
 Pour surveiller un autre dossier, changez **Export Folder** dans la section **Settings** (voir
 [Réglages](../panneau.md#réglages)).
 
-## Le rapport du projet
-
-Juste sous le nom du projet, le **Project Report** explique ce que l'add-on a compris du projet et ce qui peut
-rendre le résultat différent de LiquiGen, le plus grave d'abord. Une copie texte est écrite à côté du projet
-(`<projet>.jfxb_report.txt`).
-
-![Le rapport du projet](../images/pp-03-rapport.png)
-
-Le détail de chaque partie du rapport est dans [Premiers pas](../premiers-pas.md#le-rapport-du-projet) de la
-documentation complète.
-
 ## Et ensuite
 
 - Réglez le liquide : [La section Liquid](liquide.md).

@@ -9,7 +9,7 @@
                      "id":  "jangafx_bridge",
                      "name":  "JangaFX Bridge",
                      "tagline":  "Import and live-reload EmberGen and LiquiGen exports",
-                     "version":  "0.26.7",
+                     "version":  "0.29.0",
                      "type":  "add-on",
                      "maintainer":  "JangaFX Bridge Contributors",
                      "license":  [
@@ -25,9 +25,9 @@
                                   "Import-Export",
                                   "Physics"
                               ],
-                     "archive_url":  "https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.26.7/jangafx_bridge-0.26.7.zip",
-                     "archive_size":  471829,
-                     "archive_hash":  "sha256:12fa48d167c9d3d3878ebdec1d5ce6fe6f9ffb6741ef836216cb2119e134f959"
+                     "archive_url":  "https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip",
+                     "archive_size":  502599,
+                     "archive_hash":  "sha256:670d2f71f486ee324d997a14be1ff7d8d2c365bea7c648bf409754acca954bd0"
                  }
              ]
 }

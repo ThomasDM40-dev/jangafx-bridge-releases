@@ -22,8 +22,8 @@ Pour comparer, il faut une image d'EmberGen :
 - **ou une capture d'écran** : choisissez-la dans **Screenshot** (fenêtre entière d'EmberGen ou seulement sa vue
   3D) et indiquez dans **At Frame** l'image de la timeline d'EmberGen qu'elle montre.
 
-Si EmberGen n'a enregistré qu'une vignette, le rapport le dit (« EmberGen n'a enregistré qu'une vignette dans le
-projet : aucun rendu de référence à comparer ») et propose d'ajouter une capture. Si le film enregistré ne montre
+Si EmberGen n'a enregistré qu'une vignette, c'est écrit sous le bouton (« EmberGen n'a enregistré qu'une vignette dans le
+projet : aucun rendu de référence à comparer ») : ajoutez une capture. Si le film enregistré ne montre
 aucune image exportée, réexportez depuis EmberGen la plage d'images que vous regardez.
 
 ## Vérifier contre EmberGen
@@ -33,18 +33,18 @@ puis les compare à EmberGen zone par zone (cœur des flammes, flammes, fumée �
 gros projet, comptez plusieurs minutes (le travail est arrêté au bout de 15 minutes).
 
 Avant de lancer, l'add-on vérifie la scène : s'il manque quelque chose (par exemple une lumière du projet), il
-répond « Fix the scene first (… problem(s) in the project report) » et le rapport dit quoi corriger.
+répond « Fix the scene first: … problem(s), listed under the button » et la liste sous le bouton dit quoi corriger.
 
 À la fin :
 
 - l'image **EmberGen | Blender** apparaît sous le bouton, côte à côte ;
-- les différences mesurées s'ajoutent au [rapport du projet](premiers-pas.md#le-rapport-du-projet), par exemple
+- les différences mesurées sont écrites sous l'image, par exemple
   « La fumée éclairée est plus sombre » ou « L'effet est moins étendu que dans EmberGen » ;
 - si les couleurs sont proches partout : « Couleurs proches d'EmberGen dans toutes les zones mesurées » ;
-- si un Auto Match peut aider, le rapport le propose avec son bouton.
+- si un Auto Match peut aider, c'est dit aussi.
 
 Quand le rendu ne se superpose pas à la référence (autre instant, autre cadrage), seules les couleurs sont
-comparées, et le rapport le dit.
+comparées, et c'est écrit sous l'image.
 
 ## Auto Match
 
@@ -93,6 +93,6 @@ LiquiGen n'enregistre aucun rendu dans son projet : il faut une capture. Dans la
 3. cliquez sur **Check against LiquiGen**.
 
 Le bouton reste grisé tant qu'il n'y a pas de capture ; la raison est écrite dessous. La comparaison porte sur la
-forme, la luminosité, les couleurs et les reflets, et les différences s'ajoutent au rapport. Les seuils de cette
+forme, la luminosité, les couleurs et les reflets, et les différences sont écrites sous l'image. Les seuils de cette
 comparaison sont **provisoires** (pas encore mesurés sur des captures LiquiGen) ; il n'y a pas d'Auto Match pour
 LiquiGen.

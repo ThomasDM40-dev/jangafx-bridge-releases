@@ -2,34 +2,28 @@
 
 # Troubleshooting
 
-The most common problems and what to do. Also remember to read the
-[project report](premiers-pas.md#the-project-report): it flags many of these cases and often offers
-the right button.
+The most common problems and what to do.
 
-## VDBs are slow to read
+## Blender lags with a large VDB
 
-**What you see**: Blender takes a long time to change frame; the **Export** section shows "Slow to read: no
-grid index" and the report says "The VDBs have no grid table: slow reading".
+**In the 3D viewport**: check that **Viewport Display** (**Export** section) is set to **Fast**. Right after the
+import, wait for the **Fast viewport** bar to finish: the light copies are prepared in the background. If the export
+is in a protected folder or on a full disk, they cannot be written and the 3D viewport keeps the original files.
 
-**Why**: the VDBs written by EmberGen have no grid table. Blender re-reads the whole file for
-each grid, at every frame.
+**At render time**: the VDBs written by EmberGen have no grid table, so Blender re-reads the whole file for each
+grid, at every frame. Click **Optimize VDB Files** (**Export** section, under **File Details**): the add-on writes an
+indexed, lossless copy in a `JangaFX Optimized` subfolder next to the export, then uses it. Allow for the disk space
+(the size is shown under the button). Esc during the conversion cancels it (files already converted are kept).
 
-**What to do**: click **Optimize VDB Files** (**Export** section, or directly in the report). The add-on
-writes an indexed, lossless copy (same grids, same values) in a `JangaFX Optimized` subfolder next to
-the export, then uses it: the line becomes "Optimized VDB copy in use". Allow for the disk space
-(the size is shown under the button). Esc during the conversion cancels it (files already converted are
-kept).
-
-![Optimize VDB Files in the Export section](../images/pan-02-export.png)
+![The Export section](../images/pan-02-export.png)
 
 ## The material comes from an older version
 
-**What you see**: the report says "The material was built by another version of the EmberGen look".
+**What you see**: after an add-on update, an effect imported before does not have the new look.
 
 **Why**: the add-on was updated since the import; your file's material dates from the old version.
 
-**What to do**: click the button offered in the report, **Rebuild Material (Reload)**, or **Reload**
-in the **Export** section. The material is rebuilt from the project.
+**What to do**: click **Reload** in the **Export** section. The material is rebuilt from the project.
 
 ## Colours change after adding the effect
 
@@ -97,7 +91,7 @@ demanding programs during a check.
 
 ## A check refuses to start
 
-- "Fix the scene first (… problem(s) in the project report)": first fix what the report says (for
+- "Fix the scene first: … problem(s), listed under the button": first fix what is written under the button (for
   example a missing project light: **Apply Project Scene**).
 - "A background check or Auto Match is already running": wait for the current job to finish, or stop it
   with the cross.

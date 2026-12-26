@@ -38,7 +38,7 @@ JangaFX Bridge links LiquiGen with Blender:
 ## Contents
 
 1. [Installation](../../en/installation.md) — install the add-on and receive updates (shared with EmberGen).
-2. [Getting started with LiquiGen](premiers-pas.md) — export from LiquiGen, open the project, read the report.
+2. [Getting started with LiquiGen](premiers-pas.md) — export from LiquiGen, open the project.
 3. [The Liquid section](liquide.md) — the liquid look, foam, smoothing, white water particles.
 4. [Check and export](verifier-et-exporter.md) — compare to a LiquiGen capture, export as `.blend`.
 5. [Troubleshooting](../../en/depannage.md) — common problems (shared with EmberGen).

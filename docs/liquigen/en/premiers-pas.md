@@ -62,17 +62,6 @@ is checked).
 To watch another folder, change **Export Folder** in the **Settings** section (see
 [Settings](../../en/panneau.md#settings)).
 
-## The project report
-
-Right under the project name, the **Project Report** explains what the add-on understood from the project and
-what can make the result differ from LiquiGen, most serious first. A text copy is written next to the project
-(`<project>.jfxb_report.txt`).
-
-![The project report](../../images/pp-03-rapport.png)
-
-Each part of the report is described in [Getting started](../../en/premiers-pas.md#the-project-report) of the
-full documentation.
-
 ## Next
 
 - Tune the liquid: [The Liquid section](liquide.md).

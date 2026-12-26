@@ -94,7 +94,7 @@ With this method, updates are not automatic: repeat the same steps with the new 
 In **Edit > Preferences > Add-ons**, search for `JangaFX`: the checkbox of **JangaFX Bridge** must be ticked.
 Expand the row to see its preferences:
 
-- **French / English**: language of the project report and the help popups;
+- **French / English**: language of the check messages and the help popups;
 - **GPU for Background Renders**: checks and Auto Match use the graphics card chosen in
   **Preferences > System** (see [Troubleshooting](depannage.md#the-graphics-card-is-not-used));
 - **Check against EmberGen after import**: see

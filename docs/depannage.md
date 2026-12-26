@@ -2,34 +2,30 @@
 
 # Dépannage
 
-Les problèmes les plus courants et ce qu'il faut faire. Pensez aussi à lire le
-[rapport du projet](premiers-pas.md#le-rapport-du-projet) : il signale beaucoup de ces cas et propose souvent le
-bon bouton.
+Les problèmes les plus courants et ce qu'il faut faire.
 
-## Les VDB sont lents à lire
+## Blender rame avec un gros VDB
 
-**Ce que vous voyez** : Blender met longtemps à changer d'image ; la section **Export** affiche « Slow to read: no
-grid index » et le rapport dit « Les VDB n'ont pas de table des grilles : lecture lente ».
+**Dans la vue 3D** : vérifiez que **Viewport Display** (section **Export**) est sur **Fast**. Juste après l'import,
+attendez la fin de la barre **Fast viewport** : les copies légères se préparent en arrière-plan. Si l'export est dans
+un dossier protégé ou sur un disque plein, elles ne peuvent pas être écrites et la vue 3D garde les fichiers
+d'origine.
 
-**Pourquoi** : les VDB écrits par EmberGen n'ont pas de table des grilles. Blender relit tout le fichier pour
-chaque grille, à chaque image.
+**Au rendu** : les VDB écrits par EmberGen n'ont pas de table des grilles, Blender relit donc tout le fichier pour
+chaque grille, à chaque image. Cliquez sur **Optimize VDB Files** (section **Export**, sous **File Details**) :
+l'add-on écrit une copie indexée, sans perte, dans un sous-dossier `JangaFX Optimized` à côté de l'export, puis
+l'utilise. Prévoyez la place sur le disque (la taille est indiquée sous le bouton). Échap pendant la conversion
+l'annule (les fichiers déjà convertis sont gardés).
 
-**Que faire** : cliquez sur **Optimize VDB Files** (section **Export**, ou directement dans le rapport). L'add-on
-écrit une copie indexée, sans perte (mêmes grilles, mêmes valeurs), dans un sous-dossier `JangaFX Optimized` à
-côté de l'export, puis l'utilise : la ligne devient « Optimized VDB copy in use ». Prévoyez la place sur le disque
-(la taille est indiquée sous le bouton). Échap pendant la conversion l'annule (les fichiers déjà convertis sont
-gardés).
-
-![Optimize VDB Files dans la section Export](images/pan-02-export.png)
+![La section Export](images/pan-02-export.png)
 
 ## Le matériau vient d'une ancienne version
 
-**Ce que vous voyez** : le rapport dit « Le matériau a été construit par une autre version du look EmberGen ».
+**Ce que vous voyez** : après une mise à jour de l'add-on, un effet importé avant n'a pas le nouveau look.
 
 **Pourquoi** : l'add-on a été mis à jour depuis l'import ; le matériau de votre fichier date de l'ancienne version.
 
-**Que faire** : cliquez sur le bouton proposé dans le rapport, **Rebuild Material (Reload)**, ou sur **Reload**
-dans la section **Export**. Le matériau est reconstruit depuis le projet.
+**Que faire** : cliquez sur **Reload** dans la section **Export**. Le matériau est reconstruit depuis le projet.
 
 ## Les couleurs changent après l'ajout
 
@@ -97,8 +93,8 @@ programmes gourmands pendant une vérification.
 
 ## Une vérification refuse de démarrer
 
-- « Fix the scene first (… problem(s) in the project report) » : corrigez d'abord ce que dit le rapport (par
-  exemple une lumière du projet manquante : **Apply Project Scene**).
+- « Fix the scene first: … problem(s), listed under the button » : corrigez d'abord ce qui est écrit sous le bouton
+  (par exemple une lumière du projet manquante : **Apply Project Scene**).
 - « A background check or Auto Match is already running » : attendez la fin du travail en cours, ou arrêtez-le
   avec la croix.
 - « Needs the EmberGen project (.ember) of this export » : l'export n'a pas de projet `.ember` à côté ; ouvrez-le

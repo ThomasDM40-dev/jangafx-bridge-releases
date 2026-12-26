@@ -47,9 +47,10 @@ JangaFX Bridge fait le lien entre EmberGen (fumée, feu, étincelles) et Blender
 2. [Premiers pas](premiers-pas.md) — ouvrir un projet, ce qui apparaît dans la scène, lire le rapport.
 3. [Le panneau JangaFX](panneau.md) — chaque section du panneau, réglage par réglage.
 4. [Vérifier contre EmberGen et Auto Match](verifier-et-auto-match.md) — comparer à EmberGen et caler le look.
-5. [Exporter l'effet en .blend](export.md) — mettre l'effet dans une autre scène.
-6. [L'assistant IA](assistant-ia.md) — installer Ollama et demander des retouches.
-7. [Dépannage](depannage.md) — les problèmes courants et leurs solutions.
+5. [Comparaison avec EmberGen](comparaison.md) — les deux rendus côte à côte, et ce qui reste différent.
+6. [Exporter l'effet en .blend](export.md) — mettre l'effet dans une autre scène.
+7. [L'assistant IA](assistant-ia.md) — installer Ollama et demander des retouches.
+8. [Dépannage](depannage.md) — les problèmes courants et leurs solutions.
 
 ## Où trouver l'add-on dans Blender
 

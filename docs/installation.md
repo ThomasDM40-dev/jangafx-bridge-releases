@@ -96,7 +96,7 @@ Avec cette méthode, les mises à jour ne sont pas automatiques : refaites la m�
 Dans **Edit > Preferences > Add-ons**, cherchez `JangaFX` : la case de **JangaFX Bridge** doit être cochée.
 Dépliez la ligne pour voir ses préférences :
 
-- **French / English** : langue du rapport de projet et des fenêtres d'aide ;
+- **French / English** : langue des messages de vérification et des fenêtres d'aide ;
 - **GPU for Background Renders** : les vérifications et Auto Match utilisent la carte graphique choisie dans
   **Preferences > System** (voir [Dépannage](depannage.md#la-carte-graphique-nest-pas-utilisée)) ;
 - **Vérifier contre EmberGen après l'import** : voir

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparaison avec EmberGen — JangaFX Bridge</title>
+<link rel="icon" href="logos/embergen.png">
+<link rel="stylesheet" href="style.css?v=0.29.0">
+</head>
+<body class="eg">
+<a class="skip" href="#content">Aller au contenu</a>
+<header class="top">
+  <a class="brand" href="index.html"><img class="logo" src="logos/embergen.png" alt="" width="28" height="28">JangaFX Bridge <em>Documentation</em></a>
+  <nav class="switch">
+<a href="comparaison.html" aria-current="page"><img src="logos/embergen.png" alt="" width="20" height="20">EmberGen</a>
+<a href="liquigen/index.html"><img src="logos/liquigen.png" alt="" width="20" height="20">LiquiGen</a>
+  </nav>
+  <a class="lang" href="en/comparaison.html">English</a>
+</header>
+<div class="layout">
+  <nav class="side">
+    <a class="drop" href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Fjangafx-bridge-releases%2Fmain%2Findex.json&amp;blender_version_min=4.5.0" title="Glissez ce bouton dans une fenêtre de Blender 4.5+" draggable="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>Glisser-déposer dans Blender</a>
+    <p class="drop-hint">…ou <a href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip">télécharger</a> et <a href="installation.html#installer-depuis-un-fichier-zip">Install from Disk</a></p>
+    <details open><summary>Sommaire</summary><ul>
+<li><a href="index.html">JangaFX Bridge pour EmberGen</a></li>
+<li><a href="installation.html">Installation</a></li>
+<li><a href="premiers-pas.html">Premiers pas</a></li>
+<li><a href="panneau.html">Le panneau JangaFX</a></li>
+<li><a href="verifier-et-auto-match.html">Vérifier contre EmberGen et Auto Match</a></li>
+<li><a href="comparaison.html" aria-current="page">Comparaison avec EmberGen</a></li>
+<li><a href="export.html">Exporter l&#x27;effet en .blend</a></li>
+<li><a href="assistant-ia.html">L&#x27;assistant IA</a></li>
+<li><a href="depannage.html">Dépannage</a></li>
+    </ul></details>
+  </nav>
+  <main id="content">
+<article>
+<h1 id="comparaison-avec-embergen">Comparaison avec EmberGen</h1>
+<p>Les mêmes effets, rendus par EmberGen (à gauche) et par Blender avec JangaFX Bridge 0.29.0 (à droite). Le projet est
+ouvert avec l'add-on, sans retouche à la main.</p>
+<figure><a href="images/comparaison/aerial-explosion-2.png"><img alt="Explosion aérienne (écart 0,11)" src="images/comparaison/aerial-explosion-2.png" loading="lazy"></a><figcaption>Explosion aérienne (écart 0,11)</figcaption></figure>
+<figure><a href="images/comparaison/battle-ship-muzzle-flash.png"><img alt="Tir de cuirassé (écart 0,17)" src="images/comparaison/battle-ship-muzzle-flash.png" loading="lazy"></a><figcaption>Tir de cuirassé (écart 0,17)</figcaption></figure>
+<figure><a href="images/comparaison/oil-fire.png"><img alt="Feu de pétrole (écart 0,18)" src="images/comparaison/oil-fire.png" loading="lazy"></a><figcaption>Feu de pétrole (écart 0,18)</figcaption></figure>
+<figure><a href="images/comparaison/volcanic-eruption.png"><img alt="Éruption volcanique (écart 0,15)" src="images/comparaison/volcanic-eruption.png" loading="lazy"></a><figcaption>Éruption volcanique (écart 0,15)</figcaption></figure>
+<figure><a href="images/comparaison/car-burnout.png"><img alt="Fumée de pneus (écart 0,09)" src="images/comparaison/car-burnout.png" loading="lazy"></a><figcaption>Fumée de pneus (écart 0,09)</figcaption></figure>
+<figure><a href="images/comparaison/rocket-nitrogen.png"><img alt="Azote d'une fusée (écart 0,15)" src="images/comparaison/rocket-nitrogen.png" loading="lazy"></a><figcaption>Azote d'une fusée (écart 0,15)</figcaption></figure>
+<figure><a href="images/comparaison/surface-burning-laser.png"><img alt="Laser qui brûle une surface (écart 0,14)" src="images/comparaison/surface-burning-laser.png" loading="lazy"></a><figcaption>Laser qui brûle une surface (écart 0,14)</figcaption></figure>
+<figure><a href="images/comparaison/candle-flame.png"><img alt="Flamme de bougie (écart 0,20)" src="images/comparaison/candle-flame.png" loading="lazy"></a><figcaption>Flamme de bougie (écart 0,20)</figcaption></figure>
+<figure><a href="images/comparaison/tech-shape-scattering.png"><img alt="Fumée éclairée par une lampe (écart 0,28)" src="images/comparaison/tech-shape-scattering.png" loading="lazy"></a><figcaption>Fumée éclairée par une lampe (écart 0,28)</figcaption></figure>
+<h2 id="comment-cest-mesuré">Comment c'est mesuré</h2>
+<p>Les projets d'exemple d'EmberGen (versions 1.0 et 1.1) ont été exportés, ouverts dans Blender 5.2, puis comparés à
+l'image d'EmberGen au même instant. L'<strong>écart</strong> mesure la différence de lumière entre les deux images : 0 veut dire
+identique.</p>
+<ul>
+<li>116 effets comparés, une image chacun, en 256 pixels et sans bloom.</li>
+<li>Écart moyen : 0,25 ; écart médian : 0,20.</li>
+<li>99 effets sur 116 sont sous 0,35.</li>
+<li>17 autres effets n'ont pas pu être comparés : image noire à cet instant, ou effet non exporté.</li>
+</ul>
+<p>Les images de cette page ont été choisies : ce sont surtout de bons résultats. Les ratés sont juste en dessous.</p>
+<h2 id="ce-qui-reste-différent">Ce qui reste différent</h2>
+<figure><a href="images/comparaison/rainstorm.png"><img alt="Orage de pluie (écart 0,54)" src="images/comparaison/rainstorm.png" loading="lazy"></a><figcaption>Orage de pluie (écart 0,54)</figcaption></figure>
+<figure><a href="images/comparaison/magic-and-sparks.png"><img alt="Magie et étincelles (écart 0,63)" src="images/comparaison/magic-and-sparks.png" loading="lazy"></a><figcaption>Magie et étincelles (écart 0,63)</figcaption></figure>
+<figure><a href="images/comparaison/underwater-detonation.png"><img alt="Détonation sous-marine (écart 0,91)" src="images/comparaison/underwater-detonation.png" loading="lazy"></a><figcaption>Détonation sous-marine (écart 0,91)</figcaption></figure>
+<ul>
+<li><strong>Fumée très fine</strong> (pluie, jets de vapeur) : l'export VDB la supprime. Mettez <strong>Threshold</strong> à 0 dans le nœud
+  d'export d'EmberGen avant d'exporter ; pour l'orage de pluie, l'écart passe de 0,54 à 0,10.</li>
+<li><strong>Magie, étincelles et gros nuages d'orage</strong> : la couleur ou la lumière diffusée est encore trop faible.</li>
+<li><strong>Détonation sous-marine</strong> : la teinte de l'eau autour de l'effet n'est pas reprise.</li>
+<li><strong>Ombre des particules sur la fumée</strong> : elle n'est pas dans le fichier VDB.</li>
+<li><strong>Objets visibles d'EmberGen</strong> (fusée, volcan, sphères…) : ils sont recréés dans Blender, avec leur place, leur
+  couleur et leur animation. Leur luminosité est approchée, et vos propres fichiers 3D ne sont pas réimportés.</li>
+</ul>
+</article>
+<nav class="pager">
+<a class="prev" href="verifier-et-auto-match.html"><span>Précédent</span>Vérifier contre EmberGen et Auto Match</a>
+<a class="next" href="export.html"><span>Suivant</span>Exporter l&#x27;effet en .blend</a>
+</nav>
+  </main>
+  <aside class="toc"><p>Sur cette page</p><ul><li><a href="#comment-cest-mesuré">Comment c'est mesuré</a></li>
+<li><a href="#ce-qui-reste-différent">Ce qui reste différent</a></li></ul></aside>
+</div>
+<script>
+// Glisser le bouton = son lien (Blender lit l'URL du zip) ; un clic ne télécharge rien, comme sur extensions.blender.org.
+document.querySelectorAll(".drop").forEach(function (a) {
+  a.addEventListener("dragstart", function (e) {
+    e.dataTransfer.setData("text/uri-list", a.href);
+    e.dataTransfer.setData("text/plain", a.href);
+  });
+  a.addEventListener("click", function (e) { e.preventDefault(); });
+});
+</script>
+<footer class="foot">
+  <a href="index.html"><img src="logos/embergen.png" alt="" width="20" height="20">EmberGen</a>
+  <a href="liquigen/index.html"><img src="logos/liquigen.png" alt="" width="20" height="20">LiquiGen</a>
+  <span><img src="logos/logo-bridge.png" alt="" width="20" height="20"> JangaFX Bridge</span>
+  <span>v0.29.0</span>
+  <small>EmberGen et LiquiGen sont des marques de JangaFX ; leurs logos désignent ici les logiciels.</small>
+</footer>
+</body>
+</html>

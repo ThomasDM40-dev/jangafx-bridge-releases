@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Check against EmberGen and Auto Match — JangaFX Bridge</title>
 <link rel="icon" href="../logos/embergen.png">
-<link rel="stylesheet" href="../style.css?v=0.29.0">
+<link rel="stylesheet" href="../style.css?v=0.30.0">
 </head>
 <body class="eg">
 <a class="skip" href="#content">Skip to content</a>
@@ -19,8 +19,8 @@
 </header>
 <div class="layout">
   <nav class="side">
-    <a class="drop" href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Fjangafx-bridge-releases%2Fmain%2Findex.json&amp;blender_version_min=4.5.0" title="Drag this button into a Blender 4.5+ window" draggable="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>Drag and Drop into Blender</a>
-    <p class="drop-hint">…or <a href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip">download</a> and <a href="../en/installation.html#install-from-a-zip-file">Install from Disk</a></p>
+    <a class="drop" href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.30.0/jangafx_bridge-0.30.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Fjangafx-bridge-releases%2Fmain%2Findex.json&amp;blender_version_min=4.5.0" title="Drag this button into a Blender 4.5+ window" draggable="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>Drag and Drop into Blender</a>
+    <p class="drop-hint">…or <a href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.30.0/jangafx_bridge-0.30.0.zip">download</a> and <a href="../en/installation.html#install-from-a-zip-file">Install from Disk</a></p>
     <details open><summary>Contents</summary><ul>
 <li><a href="index.html">JangaFX Bridge for EmberGen</a></li>
 <li><a href="installation.html">Installation</a></li>
@@ -52,25 +52,25 @@ in the background..." replaces the buttons, and the cross on the right (<strong>
 <li><strong>or a screenshot</strong>: choose it in <strong>Screenshot</strong> (EmberGen's whole window or only its 3D
   view) and enter in <strong>At Frame</strong> the EmberGen timeline frame it shows.</li>
 </ul>
-<p>If EmberGen only saved a thumbnail, the report says so ("EmberGen only saved a thumbnail in the
-project: no reference render to compare with") and suggests adding a screenshot. If the saved movie shows
+<p>If EmberGen only saved a thumbnail, it is written under the button ("EmberGen only saved a thumbnail in the
+project: no reference render to compare with"): add a screenshot. If the saved movie shows
 no exported frame, re-export from EmberGen the frame range you are looking at.</p>
 <h2 id="check-against-embergen">Check against EmberGen</h2>
 <p><strong>Check against EmberGen</strong> renders, in the background Blender, the exported frames that the reference shows,
 then compares them with EmberGen zone by zone (flame core, flames, lit smoke, smoke in shadow…). On a
 large project, allow several minutes (the job is stopped after 15 minutes).</p>
 <p>Before starting, the add-on checks the scene: if something is missing (for example a project light), it
-answers "Fix the scene first (… problem(s) in the project report)" and the report says what to fix.</p>
+answers "Fix the scene first: … problem(s), listed under the button" and the list under the button says what to fix.</p>
 <p>At the end:</p>
 <ul>
 <li>the <strong>EmberGen | Blender</strong> image appears under the button, side by side;</li>
-<li>the measured differences are added to the <a href="premiers-pas.html#the-project-report">project report</a>, for example
+<li>the measured differences are written under the image, for example
   "The lit smoke is darker" or "The effect is less spread out than in EmberGen";</li>
 <li>if the colours are close everywhere: "Colours close to EmberGen in all measured zones";</li>
-<li>if an Auto Match can help, the report offers it with its button.</li>
+<li>if an Auto Match can help, it says so too.</li>
 </ul>
 <p>When the render does not overlap the reference (another moment, another framing), only the colours are
-compared, and the report says so.</p>
+compared, and it is written under the image.</p>
 <h2 id="auto-match">Auto Match</h2>
 <p><strong>Auto Match to EmberGen</strong> matches Blender's look to the reference, with no intervention:</p>
 <ol>
@@ -110,7 +110,7 @@ nothing for LiquiGen, nor during another check or an Auto Match.</p>
 <li>click <strong>Check against LiquiGen</strong>.</li>
 </ol>
 <p>The button stays greyed out as long as there is no screenshot; the reason is written below it. The comparison covers
-shape, brightness, colours and highlights, and the differences are added to the report. The thresholds of this
+shape, brightness, colours and highlights, and the differences are written under the image. The thresholds of this
 comparison are <strong>provisional</strong> (not yet measured on LiquiGen screenshots); there is no Auto Match for
 LiquiGen.</p>
 </article>
@@ -139,7 +139,7 @@ document.querySelectorAll(".drop").forEach(function (a) {
   <a href="../en/index.html"><img src="../logos/embergen.png" alt="" width="20" height="20">EmberGen</a>
   <a href="../liquigen/en/index.html"><img src="../logos/liquigen.png" alt="" width="20" height="20">LiquiGen</a>
   <span><img src="../logos/logo-bridge.png" alt="" width="20" height="20"> JangaFX Bridge</span>
-  <span>v0.29.0</span>
+  <span>v0.30.0</span>
   <small>EmberGen and LiquiGen are trademarks of JangaFX; their logos here identify the software.</small>
 </footer>
 </body>

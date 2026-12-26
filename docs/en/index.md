@@ -47,9 +47,10 @@ JangaFX Bridge links EmberGen (smoke, fire, sparks) with Blender:
 2. [Getting started](premiers-pas.md) — open a project, what appears in the scene, read the report.
 3. [The JangaFX panel](panneau.md) — every section of the panel, setting by setting.
 4. [Check against EmberGen and Auto Match](verifier-et-auto-match.md) — compare with EmberGen and match the look.
-5. [Export the effect to .blend](export.md) — put the effect in another scene.
-6. [The AI assistant](assistant-ia.md) — install Ollama and ask for tweaks.
-7. [Troubleshooting](depannage.md) — common problems and their solutions.
+5. [Comparison with EmberGen](comparaison.md) — both renders side by side, and what is still different.
+6. [Export the effect to .blend](export.md) — put the effect in another scene.
+7. [The AI assistant](assistant-ia.md) — install Ollama and ask for tweaks.
+8. [Troubleshooting](depannage.md) — common problems and their solutions.
 
 ## Where to find the add-on in Blender
 

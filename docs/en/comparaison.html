@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparison with EmberGen — JangaFX Bridge</title>
+<link rel="icon" href="../logos/embergen.png">
+<link rel="stylesheet" href="../style.css?v=0.29.0">
+</head>
+<body class="eg">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><img class="logo" src="../logos/embergen.png" alt="" width="28" height="28">JangaFX Bridge <em>Documentation</em></a>
+  <nav class="switch">
+<a href="../en/comparaison.html" aria-current="page"><img src="../logos/embergen.png" alt="" width="20" height="20">EmberGen</a>
+<a href="../liquigen/en/index.html"><img src="../logos/liquigen.png" alt="" width="20" height="20">LiquiGen</a>
+  </nav>
+  <a class="lang" href="../comparaison.html">Français</a>
+</header>
+<div class="layout">
+  <nav class="side">
+    <a class="drop" href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Fjangafx-bridge-releases%2Fmain%2Findex.json&amp;blender_version_min=4.5.0" title="Drag this button into a Blender 4.5+ window" draggable="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>Drag and Drop into Blender</a>
+    <p class="drop-hint">…or <a href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip">download</a> and <a href="../en/installation.html#install-from-a-zip-file">Install from Disk</a></p>
+    <details open><summary>Contents</summary><ul>
+<li><a href="index.html">JangaFX Bridge for EmberGen</a></li>
+<li><a href="installation.html">Installation</a></li>
+<li><a href="premiers-pas.html">Getting started</a></li>
+<li><a href="panneau.html">The JangaFX panel</a></li>
+<li><a href="verifier-et-auto-match.html">Check against EmberGen and Auto Match</a></li>
+<li><a href="comparaison.html" aria-current="page">Comparison with EmberGen</a></li>
+<li><a href="export.html">Export the effect to .blend</a></li>
+<li><a href="assistant-ia.html">The AI assistant</a></li>
+<li><a href="depannage.html">Troubleshooting</a></li>
+    </ul></details>
+  </nav>
+  <main id="content">
+<article>
+<h1 id="comparison-with-embergen">Comparison with EmberGen</h1>
+<p>The same effects, rendered by EmberGen (left) and by Blender with JangaFX Bridge 0.29.0 (right). The project is opened
+with the add-on, with no manual tweaks.</p>
+<figure><a href="../images/comparaison/aerial-explosion-2.png"><img alt="Aerial explosion (gap 0.11)" src="../images/comparaison/aerial-explosion-2.png" loading="lazy"></a><figcaption>Aerial explosion (gap 0.11)</figcaption></figure>
+<figure><a href="../images/comparaison/battle-ship-muzzle-flash.png"><img alt="Battleship muzzle flash (gap 0.17)" src="../images/comparaison/battle-ship-muzzle-flash.png" loading="lazy"></a><figcaption>Battleship muzzle flash (gap 0.17)</figcaption></figure>
+<figure><a href="../images/comparaison/oil-fire.png"><img alt="Oil fire (gap 0.18)" src="../images/comparaison/oil-fire.png" loading="lazy"></a><figcaption>Oil fire (gap 0.18)</figcaption></figure>
+<figure><a href="../images/comparaison/volcanic-eruption.png"><img alt="Volcanic eruption (gap 0.15)" src="../images/comparaison/volcanic-eruption.png" loading="lazy"></a><figcaption>Volcanic eruption (gap 0.15)</figcaption></figure>
+<figure><a href="../images/comparaison/car-burnout.png"><img alt="Car burnout (gap 0.09)" src="../images/comparaison/car-burnout.png" loading="lazy"></a><figcaption>Car burnout (gap 0.09)</figcaption></figure>
+<figure><a href="../images/comparaison/rocket-nitrogen.png"><img alt="Rocket nitrogen (gap 0.15)" src="../images/comparaison/rocket-nitrogen.png" loading="lazy"></a><figcaption>Rocket nitrogen (gap 0.15)</figcaption></figure>
+<figure><a href="../images/comparaison/surface-burning-laser.png"><img alt="Surface burnt by a laser (gap 0.14)" src="../images/comparaison/surface-burning-laser.png" loading="lazy"></a><figcaption>Surface burnt by a laser (gap 0.14)</figcaption></figure>
+<figure><a href="../images/comparaison/candle-flame.png"><img alt="Candle flame (gap 0.20)" src="../images/comparaison/candle-flame.png" loading="lazy"></a><figcaption>Candle flame (gap 0.20)</figcaption></figure>
+<figure><a href="../images/comparaison/tech-shape-scattering.png"><img alt="Smoke lit by a lamp (gap 0.28)" src="../images/comparaison/tech-shape-scattering.png" loading="lazy"></a><figcaption>Smoke lit by a lamp (gap 0.28)</figcaption></figure>
+<h2 id="how-it-is-measured">How it is measured</h2>
+<p>EmberGen's sample projects (versions 1.0 and 1.1) were exported, opened in Blender 5.2, then compared with EmberGen's
+image at the same moment. The <strong>gap</strong> measures the difference in light between the two images: 0 means identical.</p>
+<ul>
+<li>116 effects compared, one image each, at 256 pixels and without bloom.</li>
+<li>Average gap: 0.25; median gap: 0.20.</li>
+<li>99 effects out of 116 are below 0.35.</li>
+<li>17 other effects could not be compared: black image at that moment, or effect not exported.</li>
+</ul>
+<p>The images on this page were picked: they mostly show good results. The misses are right below.</p>
+<h2 id="what-is-still-different">What is still different</h2>
+<figure><a href="../images/comparaison/rainstorm.png"><img alt="Rainstorm (gap 0.54)" src="../images/comparaison/rainstorm.png" loading="lazy"></a><figcaption>Rainstorm (gap 0.54)</figcaption></figure>
+<figure><a href="../images/comparaison/magic-and-sparks.png"><img alt="Magic and sparks (gap 0.63)" src="../images/comparaison/magic-and-sparks.png" loading="lazy"></a><figcaption>Magic and sparks (gap 0.63)</figcaption></figure>
+<figure><a href="../images/comparaison/underwater-detonation.png"><img alt="Underwater detonation (gap 0.91)" src="../images/comparaison/underwater-detonation.png" loading="lazy"></a><figcaption>Underwater detonation (gap 0.91)</figcaption></figure>
+<ul>
+<li><strong>Very thin smoke</strong> (rain, steam jets): the VDB export removes it. Set <strong>Threshold</strong> to 0 in EmberGen's export node
+  before exporting; for the rainstorm, the gap goes from 0.54 to 0.10.</li>
+<li><strong>Magic, sparks and large storm clouds</strong>: the color or the scattered light is still too weak.</li>
+<li><strong>Underwater detonation</strong>: the tint of the water around the effect is not carried over.</li>
+<li><strong>Particle shadows on smoke</strong>: they are not in the VDB file.</li>
+<li><strong>Visible EmberGen objects</strong> (rocket, volcano, spheres…): they are rebuilt in Blender, with their place, color and
+  animation. Their brightness is approximate, and your own 3D files are not imported again.</li>
+</ul>
+</article>
+<nav class="pager">
+<a class="prev" href="verifier-et-auto-match.html"><span>Previous</span>Check against EmberGen and Auto Match</a>
+<a class="next" href="export.html"><span>Next</span>Export the effect to .blend</a>
+</nav>
+  </main>
+  <aside class="toc"><p>On this page</p><ul><li><a href="#how-it-is-measured">How it is measured</a></li>
+<li><a href="#what-is-still-different">What is still different</a></li></ul></aside>
+</div>
+<script>
+// Glisser le bouton = son lien (Blender lit l'URL du zip) ; un clic ne télécharge rien, comme sur extensions.blender.org.
+document.querySelectorAll(".drop").forEach(function (a) {
+  a.addEventListener("dragstart", function (e) {
+    e.dataTransfer.setData("text/uri-list", a.href);
+    e.dataTransfer.setData("text/plain", a.href);
+  });
+  a.addEventListener("click", function (e) { e.preventDefault(); });
+});
+</script>
+<footer class="foot">
+  <a href="../en/index.html"><img src="../logos/embergen.png" alt="" width="20" height="20">EmberGen</a>
+  <a href="../liquigen/en/index.html"><img src="../logos/liquigen.png" alt="" width="20" height="20">LiquiGen</a>
+  <span><img src="../logos/logo-bridge.png" alt="" width="20" height="20"> JangaFX Bridge</span>
+  <span>v0.29.0</span>
+  <small>EmberGen and LiquiGen are trademarks of JangaFX; their logos here identify the software.</small>
+</footer>
+</body>
+</html>

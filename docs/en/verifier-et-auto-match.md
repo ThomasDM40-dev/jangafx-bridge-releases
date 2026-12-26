@@ -22,8 +22,8 @@ To compare, you need an image from EmberGen:
 - **or a screenshot**: choose it in **Screenshot** (EmberGen's whole window or only its 3D
   view) and enter in **At Frame** the EmberGen timeline frame it shows.
 
-If EmberGen only saved a thumbnail, the report says so ("EmberGen only saved a thumbnail in the
-project: no reference render to compare with") and suggests adding a screenshot. If the saved movie shows
+If EmberGen only saved a thumbnail, it is written under the button ("EmberGen only saved a thumbnail in the
+project: no reference render to compare with"): add a screenshot. If the saved movie shows
 no exported frame, re-export from EmberGen the frame range you are looking at.
 
 ## Check against EmberGen
@@ -33,18 +33,18 @@ then compares them with EmberGen zone by zone (flame core, flames, lit smoke, sm
 large project, allow several minutes (the job is stopped after 15 minutes).
 
 Before starting, the add-on checks the scene: if something is missing (for example a project light), it
-answers "Fix the scene first (… problem(s) in the project report)" and the report says what to fix.
+answers "Fix the scene first: … problem(s), listed under the button" and the list under the button says what to fix.
 
 At the end:
 
 - the **EmberGen | Blender** image appears under the button, side by side;
-- the measured differences are added to the [project report](premiers-pas.md#the-project-report), for example
+- the measured differences are written under the image, for example
   "The lit smoke is darker" or "The effect is less spread out than in EmberGen";
 - if the colours are close everywhere: "Colours close to EmberGen in all measured zones";
-- if an Auto Match can help, the report offers it with its button.
+- if an Auto Match can help, it says so too.
 
 When the render does not overlap the reference (another moment, another framing), only the colours are
-compared, and the report says so.
+compared, and it is written under the image.
 
 ## Auto Match
 
@@ -93,6 +93,6 @@ LiquiGen saves no render in its project: you need a screenshot. In the **Liquid*
 3. click **Check against LiquiGen**.
 
 The button stays greyed out as long as there is no screenshot; the reason is written below it. The comparison covers
-shape, brightness, colours and highlights, and the differences are added to the report. The thresholds of this
+shape, brightness, colours and highlights, and the differences are written under the image. The thresholds of this
 comparison are **provisional** (not yet measured on LiquiGen screenshots); there is no Auto Match for
 LiquiGen.

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le panneau JangaFX — JangaFX Bridge</title>
 <link rel="icon" href="logos/embergen.png">
-<link rel="stylesheet" href="style.css?v=0.29.0">
+<link rel="stylesheet" href="style.css?v=0.30.0">
 </head>
 <body class="eg">
 <a class="skip" href="#content">Aller au contenu</a>
@@ -19,8 +19,8 @@
 </header>
 <div class="layout">
   <nav class="side">
-    <a class="drop" href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Fjangafx-bridge-releases%2Fmain%2Findex.json&amp;blender_version_min=4.5.0" title="Glissez ce bouton dans une fenêtre de Blender 4.5+" draggable="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>Glisser-déposer dans Blender</a>
-    <p class="drop-hint">…ou <a href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip">télécharger</a> et <a href="installation.html#installer-depuis-un-fichier-zip">Install from Disk</a></p>
+    <a class="drop" href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.30.0/jangafx_bridge-0.30.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Fjangafx-bridge-releases%2Fmain%2Findex.json&amp;blender_version_min=4.5.0" title="Glissez ce bouton dans une fenêtre de Blender 4.5+" draggable="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>Glisser-déposer dans Blender</a>
+    <p class="drop-hint">…ou <a href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.30.0/jangafx_bridge-0.30.0.zip">télécharger</a> et <a href="installation.html#installer-depuis-un-fichier-zip">Install from Disk</a></p>
     <details open><summary>Sommaire</summary><ul>
 <li><a href="index.html">JangaFX Bridge pour EmberGen</a></li>
 <li><a href="installation.html">Installation</a></li>
@@ -50,11 +50,10 @@ ouverte, avec le lien <strong>En savoir plus</strong> vers cette documentation.<
 <li>le <strong>nom du projet</strong> et la croix (à droite) pour <strong>fermer le projet</strong> (les effets déjà importés restent dans la
   scène) ;</li>
 <li><strong>Watching Exports / Watch Exports</strong> : allume ou coupe la surveillance du dossier des exports ;</li>
-<li>le dossier surveillé (en gris) ;</li>
-<li>le <a href="premiers-pas.html#le-rapport-du-projet">rapport du projet</a>.</li>
+<li>le dossier surveillé (en gris).</li>
 </ul>
 <p>Une scène peut avoir <strong>plusieurs projets</strong>. Sous la carte, chaque autre projet ouvert est un bouton : cliquez-le
-pour le rendre actif (sa carte et son rapport reviennent), sa croix le ferme. Les dossiers de VDB ajoutés à la main
+pour le rendre actif (sa carte revient), sa croix le ferme. Les dossiers de VDB ajoutés à la main
 s'y affichent aussi, en gris.</p>
 <ul>
 <li><strong>+ Project</strong> : ouvre un autre projet EmberGen ou LiquiGen, sans fermer celui-ci ;</li>
@@ -88,10 +87,7 @@ taille sur le disque (<strong>Size</strong>), l'état (<strong>Status</strong>) 
 <li>corbeille (<strong>Remove</strong>) : supprime l'objet importé (les fichiers restent sur le disque).</li>
 </ul>
 </li>
-<li><strong>Slow to read: no grid index</strong> et <strong>Optimize VDB Files</strong> : les VDB d'EmberGen n'ont pas de table des grilles,
-  Blender relit tout le fichier pour chaque grille à chaque image. <strong>Optimize VDB Files</strong> écrit une copie indexée
-  (mêmes grilles, mêmes valeurs, sans perte) dans un sous-dossier <code>JangaFX Optimized</code> et l'utilise. La taille
-  approximative de la copie est indiquée dessous. Une fois fait, la ligne devient <strong>Optimized VDB copy in use</strong>.</li>
+<li><strong>Fast viewport</strong> (barre) : préparation des fichiers légers montrés par la vue 3D ; elle disparaît une fois finie.</li>
 <li><strong>Starts at Frame</strong> : image de la scène où joue la première image de l'export. Le bouton à droite (<strong>Fit Scene
   Range</strong>) cale la plage d'images de la scène sur celle de l'export.</li>
 <li><strong>Animate Effect Time</strong> : pilote le temps de l'effet par une valeur animable (<strong>Effect Frame</strong>) pour le
@@ -100,10 +96,14 @@ taille sur le disque (<strong>Size</strong>), l'état (<strong>Status</strong>) 
 </ul>
 <p>Deux sous-sections repliées :</p>
 <ul>
-<li><strong>Viewport Display</strong> (volumes) : <strong>Full</strong> affiche le volume, <strong>Bounds</strong> seulement sa boîte (le plus rapide) ;
-  <strong>Density</strong> change la densité dans la vue 3D seulement (pas au rendu).</li>
+<li><strong>Viewport Display</strong> (volumes) : <strong>Fast</strong> montre des copies légères des VDB (lecture fluide), <strong>Full</strong> les fichiers
+  d'origine (lent sur les gros exports), <strong>Bounds</strong> seulement la boîte. Le rendu utilise toujours les fichiers
+  d'origine. <strong>Density</strong> change la densité dans la vue 3D seulement (pas au rendu).</li>
 <li><strong>File Details</strong> : source (EmberGen, LiquiGen), type de fichier, date de modification, dossier et liste des
-  grilles du VDB.</li>
+  grilles du VDB. <strong>Optimize VDB Files</strong> écrit une copie indexée des VDB (mêmes grilles, mêmes valeurs, sans perte)
+  dans <code>JangaFX Optimized</code> pour <strong>accélérer le rendu</strong> : les VDB d'EmberGen n'ont pas de table des grilles, Blender
+  relit donc tout le fichier pour chaque grille. La taille de la copie est indiquée dessous. Une fois fait, la ligne
+  devient <strong>Optimized VDB copy in use</strong>.</li>
 </ul>
 <figure><a href="images/pan-02-export.png"><img alt="La section Export avec ses sous-sections" src="images/pan-02-export.png" loading="lazy"></a><figcaption>La section Export avec ses sous-sections</figcaption></figure>
 <h2 id="look">Look</h2>
@@ -307,7 +307,7 @@ document.querySelectorAll(".drop").forEach(function (a) {
   <a href="index.html"><img src="logos/embergen.png" alt="" width="20" height="20">EmberGen</a>
   <a href="liquigen/index.html"><img src="logos/liquigen.png" alt="" width="20" height="20">LiquiGen</a>
   <span><img src="logos/logo-bridge.png" alt="" width="20" height="20"> JangaFX Bridge</span>
-  <span>v0.29.0</span>
+  <span>v0.30.0</span>
   <small>EmberGen et LiquiGen sont des marques de JangaFX ; leurs logos désignent ici les logiciels.</small>
 </footer>
 </body>

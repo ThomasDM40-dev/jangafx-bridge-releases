@@ -21,11 +21,10 @@ The first section, **JangaFX Bridge**, shows the active project in a card:
 - the **project name** and the cross (on the right) to **close the project** (effects already imported stay in the
   scene);
 - **Watching Exports / Watch Exports**: turns watching of the exports folder on or off;
-- the watched folder (in grey);
-- the [project report](premiers-pas.md#the-project-report).
+- the watched folder (in grey).
 
 A scene can hold **several projects**. Below the card, every other open project is a button: click it to make it
-active (its card and report come back), its cross closes it. VDB folders added by hand are listed there too, in
+active (its card comes back), its cross closes it. VDB folders added by hand are listed there too, in
 grey.
 
 - **+ Project**: opens another EmberGen or LiquiGen project without closing this one;
@@ -59,10 +58,7 @@ the size on disk (**Size**), the state (**Status**) and the missing frames if th
   - **Reload**: reloads it from disk;
   - folder button: opens its folder in the file explorer;
   - trash can (**Remove**): deletes the imported object (the files stay on disk).
-- **Slow to read: no grid index** and **Optimize VDB Files**: EmberGen's VDBs have no grid table,
-  so Blender re-reads the whole file for each grid at every frame. **Optimize VDB Files** writes an indexed copy
-  (same grids, same values, lossless) in a `JangaFX Optimized` subfolder and uses it. The approximate size
-  of the copy is shown below. Once done, the line becomes **Optimized VDB copy in use**.
+- **Fast viewport** (bar): preparation of the light files shown by the 3D viewport; it disappears once finished.
 - **Starts at Frame**: the scene frame where the export's first frame plays. The button on the right (**Fit Scene
   Range**) sets the scene's frame range to the export's.
 - **Animate Effect Time**: drives the effect's time with an animatable value (**Effect Frame**) to slow it down,
@@ -71,10 +67,13 @@ the size on disk (**Size**), the state (**Status**) and the missing frames if th
 
 Two collapsed subsections:
 
-- **Viewport Display** (volumes): **Full** shows the volume, **Bounds** only its box (the fastest);
-  **Density** changes the density in the 3D viewport only (not in the render).
+- **Viewport Display** (volumes): **Fast** shows light copies of the VDBs (smooth playback), **Full** the original
+  files (slow on large exports), **Bounds** only the box. The render always uses the original files. **Density**
+  changes the density in the 3D viewport only (not in the render).
 - **File Details**: source (EmberGen, LiquiGen), file type, modification date, folder and the list of
-  the VDB's grids.
+  the VDB's grids. **Optimize VDB Files** writes an indexed copy of the VDBs (same grids, same values, lossless) in
+  `JangaFX Optimized` to **speed up the render**: EmberGen's VDBs have no grid table, so Blender re-reads the whole
+  file for each grid. The size of the copy is shown below. Once done, the line becomes **Optimized VDB copy in use**.
 
 ![The Export section with its subsections](../images/pan-02-export.png)
 

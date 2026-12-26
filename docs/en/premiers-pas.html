@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Getting started — JangaFX Bridge</title>
 <link rel="icon" href="../logos/embergen.png">
-<link rel="stylesheet" href="../style.css?v=0.29.0">
+<link rel="stylesheet" href="../style.css?v=0.30.0">
 </head>
 <body class="eg">
 <a class="skip" href="#content">Skip to content</a>
@@ -19,8 +19,8 @@
 </header>
 <div class="layout">
   <nav class="side">
-    <a class="drop" href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Fjangafx-bridge-releases%2Fmain%2Findex.json&amp;blender_version_min=4.5.0" title="Drag this button into a Blender 4.5+ window" draggable="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>Drag and Drop into Blender</a>
-    <p class="drop-hint">…or <a href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.29.0/jangafx_bridge-0.29.0.zip">download</a> and <a href="../en/installation.html#install-from-a-zip-file">Install from Disk</a></p>
+    <a class="drop" href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.30.0/jangafx_bridge-0.30.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FThomasDM40-dev%2Fjangafx-bridge-releases%2Fmain%2Findex.json&amp;blender_version_min=4.5.0" title="Drag this button into a Blender 4.5+ window" draggable="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>Drag and Drop into Blender</a>
+    <p class="drop-hint">…or <a href="https://github.com/ThomasDM40-dev/jangafx-bridge-releases/releases/download/v0.30.0/jangafx_bridge-0.30.0.zip">download</a> and <a href="../en/installation.html#install-from-a-zip-file">Install from Disk</a></p>
     <details open><summary>Contents</summary><ul>
 <li><a href="index.html">JangaFX Bridge for EmberGen</a></li>
 <li><a href="installation.html">Installation</a></li>
@@ -74,25 +74,15 @@ their files (the project folder if it finds none); it is shown under the project
 EmberGen, the list updates and the effects already imported are reloaded (if <strong>Auto Reload</strong> is ticked).</p>
 <p>To watch another folder, open the <strong>Settings</strong> section and change <strong>Export Folder</strong> (see
 <a href="panneau.html#settings">Settings</a>).</p>
-<h2 id="the-project-report">The project report</h2>
-<p>Just under the project name, the <strong>Project Report</strong> explains what the add-on understood and what may make the
-result different from EmberGen. It is written in the language chosen in the add-on preferences (French by
-default). A text copy is also written next to the project (<code>&lt;project&gt;.jfxb_report.txt</code>).</p>
-<figure><a href="../images/pp-03-rapport.png"><img alt="The project report" src="../images/pp-03-rapport.png" loading="lazy"></a><figcaption>The project report</figcaption></figure>
-<p>It is split into parts:</p>
-<ul>
-<li><strong>Understood</strong>: what the project contains (smoke, flames, particles, ground, number of exported frames).</li>
-<li><strong>Affects the render</strong>: the points that make Blender's render differ from EmberGen's, most
-  serious first. The icon shows the severity (red cross: problem; triangle: warning). When a fix exists,
-  a button appears right below (for example <strong>Optimize VDB Files</strong> or <strong>Auto Match to EmberGen</strong>). If all
-  is well, the line says "Nothing found".</li>
-<li><strong>Uncertain and notes</strong> (collapsed): what the add-on could not settle, and plain information.</li>
-<li><strong>Detail: plan decisions and sources of findings</strong> (collapsed): each decision made at opening, with
-  where the value comes from. Useful for understanding, not needed day to day.</li>
-</ul>
-<figure><a href="../images/pp-04-incertitudes.png"><img alt="Uncertain and notes expanded" src="../images/pp-04-incertitudes.png" loading="lazy"></a><figcaption>Uncertain and notes expanded</figcaption></figure>
-<p>Click the <strong>Project Report</strong> title to collapse the report: a single line remains, with the number of
-findings by severity.</p>
+<h2 id="play-the-effect-in-the-3d-viewport">Play the effect in the 3D viewport</h2>
+<p>Large VDBs no longer slow Blender down: the 3D viewport shows a <strong>light version</strong> of the smoke, and the render (F12)
+always uses the original files, at full quality.</p>
+<p>The light files are prepared in the background right after the import (the displayed frame first). The
+<strong>Fast viewport</strong> bar in the <strong>Export</strong> section shows the progress; you can keep working. They take less than 1% of
+the size of the export, in <code>JangaFX Optimized/Preview</code> next to the VDBs.</p>
+<p>In the scene, the object to select and move is the one of the 3D viewport ("… Preview"): the rendered smoke
+follows it. To see the original files in the 3D viewport, choose <strong>Full</strong> in <strong>Viewport Display</strong> (see
+<a href="panneau.html#selected-export">Selected export</a>).</p>
 <h2 id="whats-next">What's next</h2>
 <ul>
 <li>Discover each section of the panel: <a href="panneau.html">The JangaFX panel</a>.</li>
@@ -109,7 +99,7 @@ findings by severity.</p>
 <li><a href="#open-an-embergen-or-liquigen-project">Open an EmberGen or LiquiGen project</a></li>
 <li><a href="#what-appears-in-the-scene">What appears in the scene</a></li>
 <li><a href="#the-exports-folder">The exports folder</a></li>
-<li><a href="#the-project-report">The project report</a></li>
+<li><a href="#play-the-effect-in-the-3d-viewport">Play the effect in the 3D viewport</a></li>
 <li><a href="#whats-next">What's next</a></li></ul></aside>
 </div>
 <script>
@@ -126,7 +116,7 @@ document.querySelectorAll(".drop").forEach(function (a) {
   <a href="../en/index.html"><img src="../logos/embergen.png" alt="" width="20" height="20">EmberGen</a>
   <a href="../liquigen/en/index.html"><img src="../logos/liquigen.png" alt="" width="20" height="20">LiquiGen</a>
   <span><img src="../logos/logo-bridge.png" alt="" width="20" height="20"> JangaFX Bridge</span>
-  <span>v0.29.0</span>
+  <span>v0.30.0</span>
   <small>EmberGen and LiquiGen are trademarks of JangaFX; their logos here identify the software.</small>
 </footer>
 </body>

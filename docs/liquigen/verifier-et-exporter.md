@@ -13,7 +13,7 @@ LiquiGen n'enregistre aucun rendu dans son projet : pour comparer, il faut une c
 3. cliquez sur **Check against LiquiGen**.
 
 Le bouton reste grisé tant qu'il n'y a pas de capture ; la raison est écrite dessous. La comparaison porte sur la
-forme, la luminosité, les couleurs et les reflets, et les différences s'ajoutent au rapport du projet.
+forme, la luminosité, les couleurs et les reflets, et les différences sont écrites sous l'image.
 
 > Les seuils de cette comparaison sont **provisoires** (pas encore mesurés sur des captures LiquiGen). Il n'y a pas
 > d'Auto Match pour LiquiGen.

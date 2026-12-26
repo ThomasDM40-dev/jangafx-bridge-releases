@@ -55,29 +55,18 @@ EmberGen, la liste se met à jour et les effets déjà importés sont rechargés
 Pour surveiller un autre dossier, ouvrez la section **Settings** et changez **Export Folder** (voir
 [Réglages](panneau.md#réglages)).
 
-## Le rapport du projet
+## Lire l'effet dans la vue 3D
 
-Juste sous le nom du projet, le **Project Report** explique ce que l'add-on a compris et ce qui peut rendre le
-résultat différent d'EmberGen. Il est écrit dans la langue choisie dans les préférences de l'add-on (français par
-défaut). Une copie texte est aussi écrite à côté du projet (`<projet>.jfxb_report.txt`).
+Les gros VDB ne ralentissent plus Blender : la vue 3D montre une **version légère** de la fumée, et le rendu (F12)
+utilise toujours les fichiers d'origine, en pleine qualité.
 
-![Le rapport du projet](images/pp-03-rapport.png)
+Les fichiers légers sont préparés en arrière-plan juste après l'import (l'image affichée d'abord). La barre
+**Fast viewport** de la section **Export** montre où ça en est ; vous pouvez continuer à travailler. Ils prennent
+moins de 1 % de la taille de l'export, dans `JangaFX Optimized/Preview` à côté des VDB.
 
-Il est découpé en parties :
-
-- **Compris** : ce que contient le projet (fumée, flammes, particules, sol, nombre d'images exportées).
-- **Ce qui change le rendu** : les points qui rendent le rendu de Blender différent de celui d'EmberGen, le plus
-  grave d'abord. L'icône dit la gravité (croix rouge : problème ; triangle : attention). Quand une solution existe,
-  un bouton apparaît juste en dessous (par exemple **Optimize VDB Files** ou **Auto Match to EmberGen**). Si tout
-  va bien, la ligne dit « Rien trouvé ».
-- **Incertitudes et notes** (repliée) : ce que l'add-on n'a pas pu trancher et les simples informations.
-- **Détail : décisions du plan et sources des constats** (repliée) : chaque décision prise à l'ouverture, avec
-  d'où vient la valeur. Utile pour comprendre, pas nécessaire au quotidien.
-
-![Incertitudes et notes dépliées](images/pp-04-incertitudes.png)
-
-Cliquez sur le titre **Project Report** pour replier le rapport : une seule ligne reste, avec le nombre de
-constats par gravité.
+Dans la scène, l'objet à sélectionner et à déplacer est celui de la vue 3D (« … Preview ») : la fumée du rendu le
+suit. Pour voir les fichiers d'origine dans la vue 3D, choisissez **Full** dans **Viewport Display** (voir
+[Export sélectionné](panneau.md#export-sélectionné)).
 
 ## Et ensuite
 

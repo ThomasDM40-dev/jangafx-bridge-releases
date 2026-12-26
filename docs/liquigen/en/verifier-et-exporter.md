@@ -12,7 +12,7 @@ LiquiGen stores no render in its project: to compare, you need a capture. In the
 3. click **Check against LiquiGen**.
 
 The button stays greyed out as long as there is no capture; the reason is written below. The comparison covers
-shape, brightness, colours and reflections, and the differences are added to the project report.
+shape, brightness, colours and reflections, and the differences are written under the image.
 
 > The thresholds of this comparison are **provisional** (not yet measured on LiquiGen captures). There is no Auto
 > Match for LiquiGen.
